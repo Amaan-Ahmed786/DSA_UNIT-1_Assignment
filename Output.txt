@@ -1,0 +1,31 @@
+Factorial Test Cases
+factorial( 0 ) = 1
+factorial( 1 ) = 1
+factorial( 5 ) = 120
+factorial( 10 ) = 3628800
+
+Fibonacci Test Cases
+Naive fib( 5 ) = 5 calls = 15
+Memo fib( 5 ) = 5 calls = 9
+Naive fib( 10 ) = 55 calls = 177
+Memo fib( 10 ) = 55 calls = 19
+Naive fib( 20 ) = 6765 calls = 21891
+Memo fib( 20 ) = 6765 calls = 39
+Naive fib( 30 ) = 832040 calls = 2692537
+Memo fib( 30 ) = 832040 calls = 59
+
+Tower of Hanoi (n = 3)
+Move disk 1 from A to C
+Move disk 2 from A to B
+Move disk 1 from C to B
+Move disk 3 from A to C
+Move disk 1 from B to A
+Move disk 2 from B to C
+Move disk 1 from A to C
+
+Binary Search Tests
+search 7 -> index 3
+search 1 -> index 0
+search 13 -> index 6
+search 2 -> index -1
+empty array test -> -1
